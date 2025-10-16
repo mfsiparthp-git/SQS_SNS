@@ -1,0 +1,19 @@
+server:
+  port: 9191
+
+aws:
+  region: ${AWS_REGION:us-east-1}
+  credentials:
+    access-key-id: ${AWS_ACCESS_KEY_ID:ABCD1234567890EFGH}
+    secret-access-key: ${AWS_SECRET_ACCESS_KEY:abcd1234efgh5678ijkl9012mnop3456qrst7890uvwx}
+
+sns:
+  topic:
+    arn: ${SNS_TOPIC_ARN:arn:aws:sns:us-east-1:123456789012:user-registration-topic}
+
+sqs:
+  queue:
+    url: ${SQS_QUEUE_URL:https://sqs.us-east-1.amazonaws.com/123456789012/user-registration-queue}
+
+app:
+  email: ${NOTIFICATION_EMAIL:parthprajapati@mailinator.com}
